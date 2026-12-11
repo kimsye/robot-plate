@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+plate_db.json
+plate_db.tmp
+plate_secret.key
+robot_*.key
+incident_log.bin
+/qr_*.png
+/plate_*.png
+*.log
+.env
+.vscode/
+.idea/
